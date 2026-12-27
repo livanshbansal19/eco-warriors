@@ -1,0 +1,228 @@
+import { assetUrl } from '../utils/assetUrl';
+
+export const ENVIRONMENTAL_ISSUES = [
+  {
+    id: 'air-pollution',
+    title: 'Air Pollution',
+    category: 'Atmosphere',
+    severity: 'High Urgency',
+    image: assetUrl('images/issue-air.jpg'),
+    shortExplanation:
+      'Harmful gases, particulate matter, and smoke degrade the air we breathe, threatening human respiratory health and urban ecosystems.',
+    causes: [
+      'Emissions from fossil-fuel vehicles and heavy traffic congestion',
+      'Industrial smokestacks, coal power plants, and manufacturing',
+      'Open burning of crop stubble, leaves, and household waste',
+      'Dust and emissions from construction and indoor cooking fuels',
+    ],
+    effects: [
+      'Increased asthma, heart disease, and respiratory illness worldwide',
+      'Smog formation reducing visibility and sunlight for urban plants',
+      'Acid rain that damages soil fertility, crops, and freshwater lakes',
+      'Accelerated warming via black carbon and ground-level ozone',
+    ],
+    solutions: [
+      'Shift toward walking, cycling, public transit, and electric mobility',
+      'Transition power grids to solar, wind, and clean renewable energy',
+      'Enforce strict industrial emission filters and air-quality monitoring',
+      'Expand urban tree canopies and green buffer zones around roads',
+    ],
+    quickStat: 'Clean air action saves lives and cuts warming pollutants together.',
+  },
+  {
+    id: 'water-pollution',
+    title: 'Water Pollution',
+    category: 'Freshwater',
+    severity: 'Critical',
+    image: assetUrl('images/issue-water.jpg'),
+    shortExplanation:
+      'Untreated sewage, industrial chemicals, and agricultural runoff contaminate rivers, lakes, and groundwater supplies.',
+    causes: [
+      'Discharge of untreated industrial effluents and heavy metals',
+      'Fertilizer and pesticide runoff from intensive farming',
+      'Inadequate municipal sewage and stormwater treatment systems',
+      'Household chemical disposal, oil leaks, and littering near waterways',
+    ],
+    effects: [
+      'Loss of safe drinking water and waterborne disease outbreaks',
+      'Algal blooms that starve aquatic life of dissolved oxygen',
+      'Poisoning of freshwater fish, amphibians, and riverside birds',
+      'Long-term contamination of aquifers used for crops and communities',
+    ],
+    solutions: [
+      'Upgrade wastewater treatment plants and natural wetland filtration',
+      'Reduce synthetic fertilizer use and adopt buffer strips near streams',
+      'Dispose of paints, oils, and medicines safely — never down drains',
+      'Organize community river cleanups and protect riparian vegetation',
+    ],
+    quickStat: 'Every river connects inland choices to the health of coastal seas.',
+  },
+  {
+    id: 'plastic-pollution',
+    title: 'Plastic Pollution',
+    category: 'Oceans & Land',
+    severity: 'Critical',
+    image: assetUrl('images/issue-plastic.jpg'),
+    shortExplanation:
+      'Over 8 million tonnes of plastic leak into marine ecosystems each year, breaking down into persistent microplastics.',
+    causes: [
+      'Over-reliance on single-use bags, bottles, cutlery, and wrappers',
+      'Low global plastic recycling rates (under 10% recycled worldwide)',
+      'Weak waste collection systems near coastal towns and rivers',
+      'Synthetic microfibers shed during laundry and tire wear particles',
+    ],
+    effects: [
+      'Marine animals ingesting or becoming entangled in plastic debris',
+      'Microplastics detected across oceans, soils, food chains, and tissues',
+      'Clogged urban drains that worsen seasonal flooding',
+      'Fossil-fuel emissions generated throughout plastic production',
+    ],
+    solutions: [
+      'Refuse single-use plastics in favor of reusable bottles and totes',
+      'Support extended producer responsibility and refill packaging models',
+      'Separate recyclable materials cleanly and reduce overall packaging',
+      'Join shoreline and neighborhood plastic-audit cleanup drives',
+    ],
+    quickStat: 'Source: UNEP — less than 10% of global plastic waste is recycled.',
+  },
+  {
+    id: 'deforestation',
+    title: 'Deforestation',
+    category: 'Land & Forests',
+    severity: 'High Urgency',
+    image: assetUrl('images/issue-deforestation.jpg'),
+    shortExplanation:
+      'Clearing forests for agriculture, logging, and urban expansion destroys vital carbon sinks and irreplaceable wildlife habitats.',
+    causes: [
+      'Agricultural expansion for cattle pasture, soy, and monoculture crops',
+      'Unsustainable commercial logging and illegal timber extraction',
+      'Infrastructure development, mining, and rapid urban sprawl',
+      'Severe wildfires intensified by prolonged drought and heat',
+    ],
+    effects: [
+      'Massive release of stored carbon dioxide into the atmosphere',
+      'Fragmented habitats threatening species that rely on forest cover',
+      'Increased soil erosion, landslides, and disrupted rainfall patterns',
+      'Loss of livelihoods for forest-dependent Indigenous communities',
+    ],
+    solutions: [
+      'Protect old-growth forests and support Indigenous land stewardship',
+      'Choose certified sustainable wood and paper products, and recycle paper',
+      'Restore degraded lands with diverse native tree species',
+      'Shift toward lower-impact diets that require less agricultural land',
+    ],
+    quickStat: 'Source: FAO — forests cover about 31% of Earth’s land area.',
+  },
+  {
+    id: 'climate-change',
+    title: 'Climate Change',
+    category: 'Global Systems',
+    severity: 'Critical',
+    image: assetUrl('images/issue-climate.jpg'),
+    shortExplanation:
+      'Long-term shifts in temperatures and weather patterns driven mainly by human greenhouse gas emissions are reshaping life on Earth.',
+    causes: [
+      'Burning coal, oil, and natural gas for electricity, heat, and transport',
+      'Industrial processes, cement production, and methane leaks',
+      'Deforestation reducing Earth’s natural carbon absorption capacity',
+      'Food waste and high-emission agricultural practices',
+    ],
+    effects: [
+      'More frequent heatwaves, severe droughts, and extreme rainfall',
+      'Agricultural yield disruptions affecting food security and prices',
+      'Rising risk of coastal flooding and climate-driven displacement',
+      'Ecosystem stress causing coral bleaching and shifting migrations',
+    ],
+    solutions: [
+      'Rapidly scale solar, wind, battery storage, and energy efficiency',
+      'Electrify homes and transport while cutting fossil-fuel dependency',
+      'Protect wetlands, forests, and seagrass meadows as carbon sinks',
+      'Advocate for strong local and national climate policies',
+    ],
+    quickStat: 'Source: UNEP — accelerating clean energy cuts the emissions gap.',
+  },
+  {
+    id: 'global-warming',
+    title: 'Global Warming',
+    category: 'Climate',
+    severity: 'Critical',
+    image: assetUrl('images/issue-warming.jpg'),
+    shortExplanation:
+      'Rising average surface and ocean temperatures accelerate polar ice melt, thermal sea expansion, and marine heatwaves.',
+    causes: [
+      'Trapped infrared radiation from rising CO₂, methane, and nitrous oxide',
+      'Loss of reflective snow and sea ice reducing Earth’s albedo effect',
+      'Thawing permafrost releasing additional ancient methane stores',
+      'Sustained growth in global energy demand powered by fossil fuels',
+    ],
+    effects: [
+      'Melting glaciers and polar ice sheets driving sea-level rise',
+      'Oceans absorbing over 90% of excess trapped heat from emissions',
+      'Intensified tropical cyclones, storm surges, and coastal erosion',
+      'Heat stress impacting vulnerable communities and outdoor workers',
+    ],
+    solutions: [
+      'Insulate buildings and cut wasted electricity in homes and offices',
+      'Adopt renewable heating, heat pumps, and rooftop solar systems',
+      'Limit unnecessary air travel and support low-carbon public transit',
+      'Back science-based net-zero commitments and energy monitoring',
+    ],
+    quickStat: 'Source: NOAA — oceans absorb over 90% of excess warming heat.',
+  },
+  {
+    id: 'loss-of-biodiversity',
+    title: 'Loss of Biodiversity',
+    category: 'Wildlife',
+    severity: 'High Urgency',
+    image: assetUrl('images/issue-biodiversity.jpg'),
+    shortExplanation:
+      'Habitat destruction, overexploitation, and pollution have driven sharp declines in monitored wildlife populations since 1970.',
+    causes: [
+      'Conversion of forests, grasslands, and wetlands into urban or farm land',
+      'Overfishing, wildlife poaching, and unsustainable harvesting',
+      'Invasive species introduced through global trade and travel',
+      'Chemical pesticides and light pollution disrupting pollinators',
+    ],
+    effects: [
+      'Weakened ecosystems less able to purify water and regulate climate',
+      'Declining pollinators threatening global fruit, nut, and crop harvests',
+      'Permanent extinction of unique species and genetic diversity',
+      'Disrupted food webs leading to pest outbreaks and ecosystem imbalance',
+    ],
+    solutions: [
+      'Plant native flowering species to support bees, birds, and butterflies',
+      'Create connected wildlife corridors and expand protected reserves',
+      'Choose sustainable seafood and avoid wildlife-derived souvenirs',
+      'Reduce pesticide use in gardens and community green spaces',
+    ],
+    quickStat: 'Source: WWF — monitored wildlife populations declined ~73% since 1970.',
+  },
+  {
+    id: 'improper-waste-management',
+    title: 'Improper Waste Management',
+    category: 'Circular Living',
+    severity: 'Moderate–High',
+    image: assetUrl('images/issue-waste.jpg'),
+    shortExplanation:
+      'Unsorted dumping and overflowing landfills waste valuable materials, leak toxic leachate, and emit potent methane gas.',
+    causes: [
+      'Lack of household source segregation for wet, dry, and hazardous waste',
+      'Over-packaging and short-lived, hard-to-repair consumer goods',
+      'Informal open dumping and burning in underserved neighborhoods',
+      'Limited local composting, e-waste, and recycling infrastructure',
+    ],
+    effects: [
+      'Methane emissions from decomposing organic waste in landfills',
+      'Soil and groundwater leaching from batteries and electronic waste',
+      'Attraction of pests and spread of preventable sanitation hazards',
+      'Lost opportunity to recover metals, glass, paper, and nutrients',
+    ],
+    solutions: [
+      'Separate wet organic, dry recyclable, and hazardous waste at home',
+      'Compost kitchen scraps to turn waste into nutrient-rich garden soil',
+      'Repair, donate, and buy durable items before replacing them',
+      'Drop off old electronics and batteries at certified e-waste centers',
+    ],
+    quickStat: 'Source: IAI — recycling aluminum saves about 95% of production energy.',
+  },
+];

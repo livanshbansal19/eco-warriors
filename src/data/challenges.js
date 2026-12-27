@@ -1,0 +1,121 @@
+export const ECO_CHALLENGES = [
+  {
+    id: 'plastic-free-7',
+    title: '7-Day Plastic-Free Challenge',
+    duration: '7 Days',
+    difficulty: 'Medium',
+    points: 150,
+    badge: 'Plastic-Free Hero',
+    description:
+      'Eliminate single-use plastics — bottles, bags, straws, and disposable cups — for one full week and document smarter swaps.',
+    instructions: [
+      'Pack a reusable bottle, cloth bag, and coffee tumbler before leaving home.',
+      'Choose unpackaged fruits, vegetables, and bakery items whenever possible.',
+      'Request "no cutlery or plastic straw" for any takeaway or delivery order.',
+      'Log every plastic item you successfully refused each day.',
+    ],
+    impactNote: 'Builds lasting low-plastic habits and reduces avoidable litter.',
+  },
+  {
+    id: 'plant-a-tree',
+    title: 'Plant a Tree Challenge',
+    duration: '1 Day + Ongoing Care',
+    difficulty: 'Easy',
+    points: 200,
+    badge: 'Tree Guardian',
+    description:
+      'Plant a native tree sapling, balcony herb, or community seedling — and commit to watering and protecting it as it grows.',
+    instructions: [
+      'Pick a native species well-suited to your local climate and sunlight.',
+      'Dig a wide hole, loosen the roots gently, and backfill with compost-rich soil.',
+      'Mulch the base lightly to retain moisture and reduce weeds.',
+      'Set a weekly reminder to water and monitor your sapling during its first season.',
+    ],
+    impactNote: 'Native greenery cools streets, absorbs carbon, and shelters wildlife.',
+  },
+  {
+    id: 'save-water',
+    title: 'Save Water Challenge',
+    duration: '5 Days',
+    difficulty: 'Easy',
+    points: 120,
+    badge: 'Water Saver',
+    description:
+      'Cut unnecessary household water consumption over five days by tightening shower, kitchen, and laundry routines.',
+    instructions: [
+      'Aim for shorter 5-minute showers and turn off taps while lathering.',
+      'Wash full laundry loads and soak stubborn dishes instead of running water.',
+      'Check every tap and toilet cistern in your home for silent leaks.',
+      'Reuse leftover rinsing water from produce to nourish potted plants.',
+    ],
+    impactNote: 'Saves clean freshwater and reduces pumping and heating energy.',
+  },
+  {
+    id: 'electricity-saving',
+    title: 'Electricity Saving Challenge',
+    duration: '7 Days',
+    difficulty: 'Medium',
+    points: 160,
+    badge: 'Climate Champion',
+    description:
+      'Track and trim unnecessary power usage across lighting, cooling, electronics, and appliances for an entire week.',
+    instructions: [
+      'Switch off power strips completely when devices are not in use.',
+      'Maximize natural daylight and keep curtains drawn during peak midday heat.',
+      'Run fans before lowering AC settings and clean dust from appliance filters.',
+      'Compare a quick meter check at the start and end of your 7-day sprint.',
+    ],
+    impactNote: 'Lowers utility demand and cuts power-grid greenhouse emissions.',
+  },
+  {
+    id: 'no-waste-day',
+    title: 'No-Waste Day Challenge',
+    duration: '1 Day',
+    difficulty: 'Hard',
+    points: 180,
+    badge: 'Eco Legend',
+    description:
+      'Spend 24 hours trying to send zero items to landfill by planning meals, composting scraps, reusing items, and refusing disposables.',
+    instructions: [
+      'Plan three waste-free meals using ingredients you already have at home.',
+      'Compost fruit peels, coffee grounds, and tea leaves rather than binning them.',
+      'Refuse paper receipts, sample packets, and single-use condiment sachets.',
+      'Audit anything left over at bedtime and plan how to avoid it next time.',
+    ],
+    impactNote: 'Reveals hidden single-use waste streams in everyday routines.',
+  },
+  {
+    id: 'green-transport',
+    title: 'Green Transport Challenge',
+    duration: '5 Days',
+    difficulty: 'Medium',
+    points: 140,
+    badge: 'Climate Champion',
+    description:
+      'Swap solo car commutes for walking, cycling, carpooling, or public transit across five days.',
+    instructions: [
+      'Map safe walking or biking routes for errands under 3 km.',
+      'Check local bus, train, or metro schedules for your main commute.',
+      'Coordinate a shared ride with a friend, family member, or teammate.',
+      'Track approximate kilometers traveled without solo driving.',
+    ],
+    impactNote: 'Cuts tailpipe emissions, urban smog, and traffic congestion.',
+  },
+  {
+    id: 'recycle-every-day',
+    title: 'Recycle Every Day Challenge',
+    duration: '7 Days',
+    difficulty: 'Easy',
+    points: 110,
+    badge: 'Green Beginner',
+    description:
+      'Practice clean, accurate daily waste sorting for one week so recyclable materials actually stay in the circular economy.',
+    instructions: [
+      'Set up distinct labeled bins for wet organic, dry recyclable, and general waste.',
+      'Rinse food residue from cans, bottles, and jars before placing them in recycling.',
+      'Flatten cardboard boxes cleanly to save bin and transport space.',
+      'Collect dead batteries or small electronics separately for certified drop-off.',
+    ],
+    impactNote: 'Prevents contamination so paper, glass, and metals can be recycled.',
+  },
+];
